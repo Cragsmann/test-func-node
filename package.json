@@ -1,0 +1,13 @@
+{
+  "name": "test-func-node",
+  "version": "1.0.0",
+  "description": "Test Knative function",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/unit.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "faas-js-runtime": "^2.2.2"
+  }
+}
